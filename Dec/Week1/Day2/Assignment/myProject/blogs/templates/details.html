@@ -3,97 +3,65 @@
 <html>
 <head>
     <title>{{ blog.title }}</title>
-
     <style>
         body {
             font-family: Arial;
-            margin: 0;
             background: #f4f7f5;
+            margin: 0;
+            padding: 30px;
         }
 
-        nav {
-            background: #173d32;
-            padding: 20px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-right: 20px;
-        }
-
-        .content {
-            width: 85%;
-            max-width: 1000px;
-            margin: 40px auto;
-            padding: 25px;
+        .container {
+            max-width: 850px;
+            margin: auto;
             background: white;
+            padding: 30px;
+            border-radius: 10px;
         }
 
         img {
             width: 100%;
-            height: 400px;
+            height: 350px;
             object-fit: cover;
+            border-radius: 10px;
         }
 
         h1 {
             color: #173d32;
-            margin: 20px 0;
         }
 
         p {
             line-height: 1.8;
-            margin: 15px 0;
         }
 
-        .back {
+        a {
             display: inline-block;
             background: #173d32;
             color: white;
             padding: 12px 20px;
             text-decoration: none;
-            margin-top: 20px;
-        }
-
-        @media(max-width: 600px) {
-            .content {
-                width: 90%;
-                padding: 15px;
-            }
-
-            img {
-                height: 250px;
-            }
+            border-radius: 5px;
         }
     </style>
 </head>
 
 <body>
 
-<nav>
-    <a href="/">Home</a>
-    <a href="/blogs/">All Blogs</a>
-</nav>
-
-<div class="content">
+<div class="container">
 
     <img src="{{ blog.image }}" alt="{{ blog.title }}">
 
     <h1>{{ blog.title }}</h1>
 
-    <p><b>Author:</b> {{ blog.author }}</p>
+    <p>Author: {{ blog.author }}</p>
+    <p>Category: {{ blog.category }}</p>
+    <p>Date: {{ blog.date }}</p>
 
-    <p><b>Category:</b> {{ blog.category }}</p>
-
-    <p><b>Date:</b> {{ blog.date }}</p>
-
-    <hr>
-
-    <h2>About This Travel</h2>
+    <h3>Full Description</h3>
 
     <p>{{ blog.content }}</p>
 
-    <a href="/blogs/" class="back">Back to Blogs</a>
+    <a href="{% url 'blog_list' %}">Back to Blogs</a>
 
 </div>
 
