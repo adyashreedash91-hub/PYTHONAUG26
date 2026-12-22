@@ -1,0 +1,4 @@
+College Name: Gitam
+Location: bbsr
+Establishment Year: 2008
+Number of Departments: 6

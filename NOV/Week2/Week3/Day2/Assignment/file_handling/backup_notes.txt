@@ -1,0 +1,6 @@
+Python is a high-level programming language.
+Python is easy to learn and understand.
+Python supports Object Oriented Programming.
+Python uses variables to store data.
+Python supports loops and functions.
+Python is used in AI, Machine Learning and Web Development.

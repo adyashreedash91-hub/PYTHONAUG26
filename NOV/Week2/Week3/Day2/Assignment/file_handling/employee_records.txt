@@ -1,0 +1,25 @@
+Employee ID: 100
+Employee Name: raja
+Department: HR
+Monthly Salary: 5000
+-------------------------
+Employee ID: 102
+Employee Name: raghav
+Department: sales
+Monthly Salary: 6000
+-------------------------
+Employee ID: 109
+Employee Name: sruti
+Department: HR
+Monthly Salary: 4000
+-------------------------
+Employee ID: 299
+Employee Name: priya
+Department: HR
+Monthly Salary: 4000
+-------------------------
+Employee ID: 100
+Employee Name: adya
+Department: HR
+Monthly Salary: 40000
+-------------------------

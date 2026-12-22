@@ -2,8 +2,8 @@
 
 #Operator in python
 
-X=10
-Y=20
+# X=10
+# Y=20
 # arithmatic
 # print(X+Y)
 # print(X-Y)
@@ -111,7 +111,7 @@ Y=20
 #         print(i, "odd")
 
 
-for i in range(1,10):
-    if i== 6:
-        break
-    print(i)
+# for i in range(1,10):
+#     if i== 6:
+#         break
+#     print(i)

@@ -1,0 +1,6 @@
+Student Name: Adya
+Roll Number: 101
+Marks: [50, 60, 80, 30, 50]
+Total Marks: 270/500
+Percentage: 54.0%
+Result: Fail
