@@ -1,0 +1,271 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.sprout-page {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-image:
+    linear-gradient(rgba(30, 20, 10, 0.12), rgba(30, 20, 10, 0.12)),
+    url("/sprout-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 45px 50px;
+  gap: 35px;
+}
+
+/* LEFT SIDE */
+
+.sprout-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  color: #fff8ed;
+  min-width: 0;
+}
+
+.sprout-brand {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 100px;
+}
+
+.sprout-heading h1 {
+  font-size: clamp(38px, 4vw, 58px);
+  line-height: 1.12;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.sprout-heading p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+/* RIGHT SIDE */
+
+.sprout-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.sprout-card {
+  width: 100%;
+  max-width: 450px;
+  background: #fff1e7;
+  border-radius: 28px;
+  padding: 48px 42px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.12);
+}
+
+.sprout-card h2 {
+  text-align: center;
+  font-size: 27px;
+  font-weight: 600;
+  color: #352d23;
+  margin: 0 0 42px;
+}
+
+/* INPUTS */
+
+.sprout-field {
+  margin-bottom: 23px;
+}
+
+.sprout-field label {
+  display: block;
+  font-size: 13px;
+  color: #352d23;
+  margin-bottom: 9px;
+}
+
+.sprout-input {
+  width: 100%;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border-radius: 13px;
+  padding: 0 15px;
+}
+
+.sprout-input span {
+  flex-shrink: 0;
+  font-size: 18px;
+  color: #514637;
+}
+
+.sprout-input input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+}
+
+.sprout-input input::placeholder {
+  color: #999;
+}
+
+.show-password {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: #555;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-top: 12px;
+}
+
+.forgot-password button {
+  border: none;
+  background: none;
+  font-size: 13px;
+  cursor: pointer;
+  color: #352d23;
+}
+
+/* BUTTON */
+
+.sprout-login-btn {
+  width: 100%;
+  height: 48px;
+  background: #50a91e;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.sprout-login-btn:hover {
+  background: #438e19;
+}
+
+.sprout-login-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.sprout-message {
+  text-align: center;
+  font-size: 13px;
+  color: #315c3b;
+  margin-top: 15px;
+}
+
+/* DIVIDER */
+
+.sprout-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 25px 0;
+}
+
+.sprout-divider span {
+  height: 1px;
+  background: #c8b9aa;
+  flex: 1;
+}
+
+.sprout-divider p {
+  color: #777;
+  font-size: 14px;
+}
+
+/* GOOGLE BUTTON */
+
+.sprout-google-btn {
+  width: 100%;
+  height: 48px;
+  background: white;
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #352d23;
+}
+
+.sprout-google-btn strong {
+  font-size: 22px;
+  color: #4285f4;
+}
+
+/* SIGNUP */
+
+.sprout-signup {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 28px;
+  color: #352d23;
+}
+
+.sprout-signup button {
+  background: none;
+  border: none;
+  color: #4b9b28;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .sprout-page {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+    gap: 35px;
+    background-attachment: fixed;
+  }
+
+  .sprout-brand {
+    margin-bottom: 35px;
+  }
+
+  .sprout-heading h1 {
+    font-size: 38px;
+  }
+
+  .sprout-right {
+    width: 100%;
+  }
+
+  .sprout-card {
+    max-width: 480px;
+    padding: 40px 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sprout-card {
+    padding: 32px 22px;
+  }
+
+  .sprout-card h2 {
+    font-size: 24px;
+    margin-bottom: 32px;
+  }
+
+  .sprout-heading h1 {
+    font-size: 34px;
+  }
+}
